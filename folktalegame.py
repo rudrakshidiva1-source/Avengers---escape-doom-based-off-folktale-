@@ -24,7 +24,7 @@ while game_running:
 
         answer = input("enter 1 to go inside the main hall:")
 
-        if answer == 1:
+        if answer == "1":
             room = "hall"
 
         else:
@@ -81,7 +81,7 @@ while game_running:
                 math_done = True 
                 room = "hall"
 
-            elif answer == "a" or "c" or "d":
+            elif answer == "a" or answer == "c" or answer == "d":
                 print("sorry wrong answer!")
 
             else: 
@@ -105,6 +105,7 @@ while game_running:
                 print("correct answer ! a drawer slides open with another key ")
                 keys += 1
                 room = "hall"
+                word_done = True 
 
             else:
                 print("sorry wrong answer :( ")
@@ -131,7 +132,7 @@ while game_running:
                 if answer == "greece":
                     print("correct! a key falls from the ceiling !")
                     keys += 1
-                    trivia_done
+                    trivia_done = True
                     room = "hall"
 
                 else:
@@ -143,7 +144,7 @@ while game_running:
                 if answer == "6":
                     print("correct answer!")
                     keys += 1
-                    trivia_done
+                    trivia_done = True 
                     room = "hall"
 
                 else:
@@ -159,16 +160,9 @@ while game_running:
             print("you put all 3 keys into the pod")
             print("you free the avengers on the way out and blast into space")
             print("congrats ! you escaped dooms spaceship ")
+            game_running = False
 
         else:
             print("the escape pod needs 3 keys you have" +str(keys)+"!")
             room = "hall"
-    
-            
-            
 
-
-
-        
-
-        
